@@ -67,7 +67,7 @@ class AccountAdmin(ModelAdmin):
             "fields": ("account_type", "account_number", "country", "city", "status")
         }),
         ("Security", {
-            "fields": ("raw_login_pin", "raw_transaction_pin", "password")
+            "fields": ("raw_login_pin", "raw_transaction_pin")
         }),
         ("Permissions", {
             "fields": ("is_active", "is_staff", "is_superuser", "groups", "user_permissions")
